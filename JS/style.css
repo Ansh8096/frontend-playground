@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+h1{
+   color: greenyellow; 
+   background-color: black;
+}
+h2{
+   color: blue; 
+   background-color: brown;
+}
+
+#btn:hover{
+    color: blue;
+    background-color: red;
+     
+}
+#btn{
+    display: block;   
+}
+
+.btn2:hover{
+    color: goldenrod;
+    background-color: black;
+}
+.par{
+    color: greenyellow; 
+    background-color: black;
+    display: inline;
+}
+
+
+.apniClass{
+    /*  '!important' will not allow changing this color, because '!important > inline style' ...  
+        color: red !important; 
+    */
+    color: blue ;
+    background-color: black;
+    font-style: italic;
+}
+
+
+.apniClass-2{
+    /*  '!important' will not allow changing this color, because '!important > inline style' ...  
+        color: red !important; 
+    */
+    color: gold ;
+    background-color: blue;
+    font-style: italic;
+}
+

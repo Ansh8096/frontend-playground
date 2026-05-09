@@ -1,0 +1,6 @@
+.apna-css{
+    color: green;
+}
+.apna-css::selection{
+    color: yellow;
+}

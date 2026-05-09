@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="toggleTheme()">Toggle Theme</button>
+    <div id="app" class="light-theme">
+        <h1>Hello Buddy</h1>
+        <p>This is dynamic changing</p>
+    </div>
+
+    <style>
+        .light-theme{
+            background: white;
+            color: black;
+            padding: 20px;
+        }
+        
+        .dark-theme{
+            background: black;
+            color: white;
+            padding: 20px;
+        }
+
+    </style>
+
+    <script>
+        function toggleTheme(){
+            var app = document.getElementById("app");
+            app.classList.toggle('dark-theme') // we can also use '.classList.add()'...
+        }
+    </script>
+
+</body>
+</html>

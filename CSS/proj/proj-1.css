@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+/* Class selector */
+.demo1{
+    color: red;
+    font-weight: bolder;
+}
+/* Id selector */
+#demo2{
+    color: blue;
+    font-weight: bold;
+}
+/* Grouping selector */
+h1,h2{
+    color: olive;
+    font-weight: 100;
+}

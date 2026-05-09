@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Edit profile</h2>
+    <input type="text" id="nameInput" placeholder="Enter new name" />
+    <br> <br>
+    <input type="text" id="bioInput" placeholder="Enter new bio" />
+    <br> <br>
+    <input type="text" id="imageInput" placeholder="Enter new image URL" />
+    <br> <br>
+    <button id="btn" onclick="updateProfile()" >Update</button>
+    <br> <br>
+
+    <div id="profileCard" class="card">
+        <img id = "profilePic"
+        src="https://static.vecteezy.com/system/resources/thumbnails/057/340/902/small/close-up-portrait-of-a-handsome-confident-man-with-a-beard-wearing-a-suit-against-a-bright-white-background-in-a-professional-setting-free-photo.jpg" 
+        alt=""
+        width="100">
+
+        <h3 id="profileName">Ansh</h3>
+        <p id="profileBio">Full stack developer</p>
+    </div>
+
+    <script>
+        function updateProfile(){
+            console.log("function runs");
+            
+            const name = document.getElementById("nameInput").value;
+            const bio = document.getElementById("bioInput").value;
+            const image = document.getElementById("imageInput").value;
+
+            if(name)document.getElementById("profileName").innerText = name;
+            if(image)document.getElementById("profilePic").setAttribute("src",image);
+            if(bio)document.getElementById("profileBio").innerText= bio;
+        }
+
+    </script>
+
+    <style>
+        .card{
+            border: 20px solid blanchedalmond;
+            padding: 15px;
+            width: 200px;
+            margin-top: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        #btn{
+            align-content: center;
+        }
+    </style>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id= "main-heading">JS Dom class-selection</h1>
+    <h2 id="topics">Interested topics</h2>
+    <ul>
+        <li>Java</li>
+        <li>C++</li>
+        <li>DSA</li>
+        <li>React</li>
+    </ul>
+
+    <script>
+        const h1 = document.getElementById("main-heading");
+        console.log(h1.innerText);
+        const items = document.getElementsByTagName("li");
+        console.log(items[0].innerText);
+        console.log(items[1].innerText);
+        console.log(items[2].innerText);
+        console.log(items[3].innerText);
+
+        // query selector
+        const q1 = document.querySelector("li"); // it only reads the first tag it matches
+        console.log(q1.innerText);
+        
+        const q2 = document.querySelectorAll("li"); // it reads all the tags it matches
+        q2.forEach((data,idx) => {
+            console.log(data.innerText);
+        })        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id= "main-heading">JS Dom class-1</h1>
+    <p class = "desc">For fetching the data</p>
+    <button id="btn">Click here</button>
+
+    <script>
+        const h1 = document.getElementById("main-heading");
+        const p1 = document.getElementsByClassName("desc")[0]; // because 'getElementsByClassName()' returns the collection.
+        const btn1 = document.getElementById("btn");
+        console.log(h1.innerText);
+        console.log(p1.innerText);
+        console.log(btn1.innerText);
+    </script>
+</body>
+</html>

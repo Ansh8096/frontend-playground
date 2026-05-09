@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#yellow{
+    height: 50px;
+    width: 70px;
+    background-color: yellow;
+}
+
+#green{
+    position: absolute;
+    left: 10%;
+    height: 60px;
+    width: 80px;
+    background-color: greenyellow;
+}
+
+#red{
+    height: 80px;
+    width: 60px;
+    background-color: red;
+}
+
+p{
+    font-size: medium;
+    font-weight: bolder;
+}
+
+#parent{
+    position: relative;
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+}
+
+#child{
+    position: absolute;
+    left: 50%;
+    height: 50px;
+    width: 50px;
+    background-color: red;
+}
